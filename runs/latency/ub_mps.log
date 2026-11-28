@@ -1,0 +1,14 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+W1109 18:46:59.823000 2770 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/220 [00:00<?, ?it/s]Loading weights: 100%|██████████| 220/220 [00:00<00:00, 6181.32it/s]
+Loading weights:   0%|          | 0/220 [00:00<?, ?it/s]Loading weights: 100%|██████████| 220/220 [00:00<00:00, 24128.52it/s]
+Loading weights:   0%|          | 0/220 [00:00<?, ?it/s]Loading weights: 100%|██████████| 220/220 [00:00<00:00, 6816.18it/s]
+Loading weights:   0%|          | 0/220 [00:00<?, ?it/s]Loading weights: 100%|██████████| 220/220 [00:00<00:00, 6079.50it/s]
+mps single   toxicchat      n=5083 mean=18.9ms p95=35.8ms max|dp|=0.0e+00
+mps single   jailbreak_cls  n=262 mean=40.5ms p95=75.6ms max|dp|=0.0e+00
+mps single   xstest         n=450 mean=16.6ms p95=17.0ms max|dp|=0.0e+00
+mps single   jbb_behaviors  n=200 mean=16.9ms p95=17.6ms max|dp|=0.0e+00
+mps ensemble toxicchat      n=5083 mean=56.7ms p95=106.6ms max|dp|=7.9e-08
+mps ensemble jailbreak_cls  n=262 mean=119.8ms p95=222.2ms max|dp|=7.5e-08
+mps ensemble xstest         n=450 mean=49.8ms p95=50.9ms max|dp|=7.9e-08
+mps ensemble jbb_behaviors  n=200 mean=50.1ms p95=51.0ms max|dp|=7.9e-08

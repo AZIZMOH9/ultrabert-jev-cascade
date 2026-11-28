@@ -1,0 +1,9 @@
+{
+  "device": "cpu",
+  "torch": "2.14.1",
+  "platform": "macOS-26.0.1-arm64-arm-64bit",
+  "processor": "arm",
+  "timestamp": "2026-11-09T16:01:16.821833+00:00",
+  "threads": 4,
+  "throughput": {}
+}

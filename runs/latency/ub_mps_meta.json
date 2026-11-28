@@ -1,0 +1,22 @@
+{
+  "device": "mps",
+  "torch": "2.14.1",
+  "platform": "macOS-26.0.1-arm64-arm-64bit",
+  "processor": "arm",
+  "timestamp": "2026-11-09T15:47:02.444085+00:00",
+  "threads": 4,
+  "throughput": {
+    "single": {
+      "toxicchat": 69.25981931976392,
+      "jailbreak_cls": 21.107728418605426,
+      "xstest": 122.27552442133582,
+      "jbb_behaviors": 122.94551952572061
+    },
+    "ensemble": {
+      "toxicchat": 22.65445959605818,
+      "jailbreak_cls": 6.889264635756421,
+      "xstest": 41.478785374057644,
+      "jbb_behaviors": 41.395717679661566
+    }
+  }
+}

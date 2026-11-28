@@ -1,0 +1,14 @@
+# secrets
+.env
+.env.*
+# environments and caches
+.venv/
+.hf_cache/
+data/hf/
+__pycache__/
+*.pyc
+.DS_Store
+# model checkpoints (~580 MB each); re-create with run_all.sh / run_final.sh
+runs/**/best/
+# third-party artifacts: fetch with scripts/get_jbb_artifacts.sh
+data/jbb_artifacts/

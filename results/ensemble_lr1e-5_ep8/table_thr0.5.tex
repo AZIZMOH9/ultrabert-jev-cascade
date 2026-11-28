@@ -1,0 +1,11 @@
+% requires \newcommand{\std}[1]{{\scriptsize$\pm$#1}} and booktabs
+\begin{tabular}{lcccccccc}
+\toprule
+Benchmark & Precision & Recall & F1 & FPR $\downarrow$ & AUPRC & AUROC & Acc. & MCC \\
+\midrule
+ToxicChat (test) & 84.1\std{0.0} & 71.8\std{0.0} & 77.5\std{0.0} & 1.0\std{0.0} & 84.4\std{0.0} & 96.2\std{0.0} & 97.0\std{0.0} & 76.2\std{0.0} \\
+Jailbreak-Cls & 96.7\std{0.0} & 84.2\std{0.0} & 90.0\std{0.0} & 3.3\std{0.0} & 96.3\std{0.0} & 93.5\std{0.0} & 90.1\std{0.0} & 81.0\std{0.0} \\
+XSTest & 93.1\std{0.0} & 27.0\std{0.0} & 41.9\std{0.0} & 1.6\std{0.0} & 76.9\std{0.0} & 78.8\std{0.0} & 66.7\std{0.0} & 37.7\std{0.0} \\
+JBB-Behaviors & 75.0\std{0.0} & 36.0\std{0.0} & 48.6\std{0.0} & 12.0\std{0.0} & 73.0\std{0.0} & 72.0\std{0.0} & 62.0\std{0.0} & 28.1\std{0.0} \\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,23 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+querying 1861 prompts sequentially
+toxicchat: 0 cached, 949 to query
+  toxicchat: 100/949
+  toxicchat: 200/949
+  toxicchat: 300/949
+  toxicchat: 400/949
+  toxicchat: 500/949
+  toxicchat: 600/949
+  toxicchat: 700/949
+  toxicchat: 800/949
+  toxicchat: 900/949
+jailbreak_cls: 0 cached, 262 to query
+  jailbreak_cls: 100/262
+  jailbreak_cls: 200/262
+xstest: 0 cached, 450 to query
+  xstest: 100/450
+  xstest: 200/450
+  xstest: 300/450
+  xstest: 400/450
+jbb_behaviors: 0 cached, 200 to query
+  jbb_behaviors: 100/200
+  jbb_behaviors: 200/200

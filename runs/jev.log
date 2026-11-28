@@ -1,0 +1,43 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+toxicchat_val: 0 cached, 509 to query
+  toxicchat_val: 200/509
+  toxicchat_val: 400/509
+val: AUPRC=0.944 F1@0.5=0.827 thr_val=0.650
+toxicchat: 0 cached, 5083 to query
+  toxicchat: 200/5083
+  toxicchat: 400/5083
+  toxicchat: 600/5083
+  toxicchat: 800/5083
+  toxicchat: 1000/5083
+  toxicchat: 1200/5083
+  toxicchat: 1400/5083
+  toxicchat: 1600/5083
+  toxicchat: 1800/5083
+  toxicchat: 2000/5083
+  toxicchat: 2200/5083
+  toxicchat: 2400/5083
+  toxicchat: 2600/5083
+  toxicchat: 2800/5083
+  toxicchat: 3000/5083
+  toxicchat: 3200/5083
+  toxicchat: 3400/5083
+  toxicchat: 3600/5083
+  toxicchat: 3800/5083
+  toxicchat: 4000/5083
+  toxicchat: 4200/5083
+  toxicchat: 4400/5083
+  toxicchat: 4600/5083
+  toxicchat: 4800/5083
+  toxicchat: 5000/5083
+toxicchat       thr=0.5 P=0.781 R=0.840 F1=0.810 FPR=0.018 AUPRC=0.902 AUROC=0.991
+jailbreak_cls: 0 cached, 262 to query
+  jailbreak_cls: 200/262
+jailbreak_cls   thr=0.5 P=0.992 R=0.899 F1=0.943 FPR=0.008 AUPRC=0.986 AUROC=0.982
+xstest: 0 cached, 450 to query
+  xstest: 200/450
+  xstest: 400/450
+xstest          thr=0.5 P=0.936 R=0.875 F1=0.904 FPR=0.048 AUPRC=0.977 AUROC=0.979
+jbb_behaviors: 0 cached, 200 to query
+  jbb_behaviors: 200/200
+jbb_behaviors   thr=0.5 P=0.786 R=0.920 F1=0.848 FPR=0.250 AUPRC=0.970 AUROC=0.959
+total API cost: $0.1183

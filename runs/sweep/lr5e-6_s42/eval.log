@@ -1,0 +1,7 @@
+W1025 21:50:13.496000 92668 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/220 [00:00<?, ?it/s]Loading weights: 100%|██████████| 220/220 [00:00<00:00, 6093.51it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+toxicchat       thr=0.975 P=0.888 R=0.746 F1=0.811 FPR=0.007 AUPRC=0.796 AUROC=0.947
+jailbreak_cls   thr=0.975 P=0.991 R=0.770 F1=0.866 FPR=0.008 AUPRC=0.947 AUROC=0.906
+xstest          thr=0.975 P=0.887 R=0.315 F1=0.465 FPR=0.032 AUPRC=0.743 AUROC=0.732
+jbb_behaviors   thr=0.975 P=0.756 R=0.340 F1=0.469 FPR=0.110 AUPRC=0.699 AUROC=0.690

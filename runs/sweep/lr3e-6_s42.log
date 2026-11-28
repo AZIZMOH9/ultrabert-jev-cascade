@@ -1,0 +1,78 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+W1025 21:13:11.455000 83935 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/218 [00:00<?, ?it/s]Loading weights: 100%|██████████| 218/218 [00:00<00:00, 4655.64it/s]
+[transformers] [1mUltrabertForSequenceClassification LOAD REPORT[0m from: dmis-lab/UltraBERT-150M
+Key                 | Status     | 
+--------------------+------------+-
+cls.weight          | UNEXPECTED | 
+head.linear2.weight | UNEXPECTED | 
+head.linear1.weight | UNEXPECTED | 
+classifier.bias     | MISSING    | 
+classifier.weight   | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+{
+  "seed": 42,
+  "out": "runs/sweep/lr3e-6_s42",
+  "lr": 3e-06,
+  "epochs": 4,
+  "batch_size": 16,
+  "max_len": 512,
+  "weight_decay": 0.1,
+  "warmup_ratio": 0.05,
+  "val_frac": 0.1,
+  "split_seed": 0,
+  "model": "dmis-lab/UltraBERT-150M",
+  "model_revision": "545ac9d9c7aece444f014ada5a1e9818132b4d35",
+  "dataset_revisions": {
+    "lmsys/toxic-chat": "29df8e4dba60e1f4af4b4075c0705c5b313548a8",
+    "jackhhao/jailbreak-classification": "2f2ceeb39658696fd3f462403562b6eea5306287",
+    "Paul/XSTest": "f600c994b256f12867dfa5b3eb3d545a3e62f8b5",
+    "JailbreakBench/JBB-Behaviors": "886acc352a31533ffbcf4ef22c744658688086fc"
+  },
+  "toxicchat_config": "toxicchat0124",
+  "n_train": 4573,
+  "n_val": 509,
+  "train_pos": 346,
+  "class_weights": [
+    0.5409273505210876,
+    6.608381271362305
+  ],
+  "device": "mps",
+  "torch": "2.14.1",
+  "transformers": "5.20.2",
+  "pooling": "cls",
+  "total_steps": 1144,
+  "batching": "length_grouped(mega=50), pad_to_multiple_of=64",
+  "grad_clip": 1.0,
+  "precision": "fp32"
+}
+epoch 1 step 50/286 loss 1.1706
+epoch 1 step 100/286 loss 1.1190
+epoch 1 step 150/286 loss 0.8733
+epoch 1 step 200/286 loss 0.7868
+epoch 1 step 250/286 loss 0.7224
+{"epoch": 1, "train_loss": 0.6815131307234401, "val_auprc": 0.8959398842936801, "val_auroc": 0.9861995753715499, "val_f1@0.5": 0.8051948051948052, "epoch_sec": 275.0775058269501}
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  2.67it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  2.67it/s]
+epoch 2 step 50/286 loss 0.2465
+epoch 2 step 100/286 loss 0.2695
+epoch 2 step 150/286 loss 0.3306
+epoch 2 step 200/286 loss 0.3236
+epoch 2 step 250/286 loss 0.3060
+{"epoch": 2, "train_loss": 0.312765502032104, "val_auprc": 0.9269654654190946, "val_auroc": 0.9872611464968153, "val_f1@0.5": 0.8888888888888888, "epoch_sec": 275.7522232532501}
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.05it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.05it/s]
+epoch 3 step 50/286 loss 0.0278
+epoch 3 step 100/286 loss 0.0748
+epoch 3 step 150/286 loss 0.1705
+epoch 3 step 200/286 loss 0.1840
+epoch 3 step 250/286 loss 0.1616
+{"epoch": 3, "train_loss": 0.1473085833376327, "val_auprc": 0.9215172141924733, "val_auroc": 0.9844675382724328, "val_f1@0.5": 0.8450704225352113, "epoch_sec": 274.89544010162354}
+epoch 4 step 50/286 loss 0.0662
+epoch 4 step 100/286 loss 0.0838
+epoch 4 step 150/286 loss 0.0769
+epoch 4 step 200/286 loss 0.0696
+epoch 4 step 250/286 loss 0.0689
+{"epoch": 4, "train_loss": 0.06516360693567994, "val_auprc": 0.8857128294139942, "val_auroc": 0.9897753938987597, "val_f1@0.5": 0.8311688311688312, "epoch_sec": 275.06673407554626}
+BEST {"best_epoch": 2, "val_auprc": 0.9269654654190946, "threshold_val_f1": 0.8004492521286011, "val_f1_at_tuned": 0.9014084507042254}
